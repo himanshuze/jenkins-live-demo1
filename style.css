@@ -1,0 +1,116 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: Arial, sans-serif;
+background: #f4f7fb;
+color: #172554;
+}
+nav {
+display: flex;
+justify-content: space-between;
+padding: 22px 8%;
+background: #ffffff;
+}
+.logo {
+font-size: 24px;
+font-weight: bold;
+color: #2563eb;
+}
+.nav-links a {
+text-decoration: none;
+margin-left: 25px;
+color: #334155;
+}
+.hero {
+min-height: 440px;
+display: flex;
+align-items: center;
+padding: 70px 10%;
+background: linear-gradient(120deg, #172554, #2563eb);
+color: white;
+}
+.hero-content {
+max-width: 700px;
+}
+.tag {
+color: #bfdbfe;
+letter-spacing: 2px;
+margin-bottom: 20px;
+
+}
+h1 {
+font-size: 48px;
+line-height: 1.2;
+}
+h1 span {
+display: block;
+color: #93c5fd;
+}
+.description {
+margin: 22px 0;
+line-height: 1.7;
+}
+.button {
+display: inline-block;
+padding: 13px 25px;
+border-radius: 6px;
+background: white;
+color: #1d4ed8;
+text-decoration: none;
+font-weight: bold;
+}
+.version {
+margin-top: 30px;
+font-size: 14px;
+}
+.services, .about {
+padding: 65px 10%;
+text-align: center;
+}
+.services h2, .about h2 {
+margin-bottom: 30px;
+}
+.cards {
+display: flex;
+gap: 20px;
+}
+.card {
+flex: 1;
+background: white;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 3px 12px #00000012;
+}
+.card p {
+margin-top: 15px;
+line-height: 1.6;
+
+color: #64748b;
+}
+.about {
+background: #eaf1ff;
+}
+footer {
+background: #172554;
+color: white;
+text-align: center;
+padding: 25px;
+}
+@media(max-width: 700px) {
+.cards {
+flex-direction: column;
+}
+h1 {
+font-size: 34px;
+}
+nav {
+padding: 18px 5%;
+}
+.nav-links a {
+margin-left: 8px;
+font-size: 13px;
+}
+}
